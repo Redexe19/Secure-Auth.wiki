@@ -683,7 +683,7 @@ mixin enforcement.
   restore, release watchdog + trusted-rejoin rescue + ability reconciliation,
   self-healing SQLite store, Argon2id + four brute-force layers, 12 h session resume,
   chest panels for players and admins, four complete localizations, 22 security events.
-- *Pre-release development builds (never published): 1.1.x — message/sandbox repair and
+- *Pre-release/Alpha testing development builds (never published): 1.1.x — message/sandbox repair and
   the switch to server-side session resume; 1.2.0 — void sandbox + action bar + 12 h
   sessions; 1.2.1 — pure-void guarantees (biome, birth guard, purifier); 1.2.2 — sensory
   lockdown + fresh dimension per boot; 1.2.3 — clean release (tab list, save residue
